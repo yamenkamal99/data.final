@@ -10,6 +10,7 @@ Multiple shops in each floor
 Shop locations inside the mall
 --------------------------------------
 🌳 Tree Structure
+
                     Mall
                   /      \
          First Floor    Second Floor
